@@ -15,6 +15,7 @@ Rooter documentation should be available if you download it, successfully instal
 DO NOT ASK ABOUT THE PROJECTS I AM TESTING RIGHT NOW PLEASE. ONLY THE FINISHED PRODUCTS I HAVE AVAILABLE.
 
 ## Updates
+* Homepage is being redone. Do not expect it to finish soon.
 
 ## Recent Projects
 * Working with Foundation
@@ -25,7 +26,7 @@ DO NOT ASK ABOUT THE PROJECTS I AM TESTING RIGHT NOW PLEASE. ONLY THE FINISHED P
 ## Delayed Projects
 * Wordpress on Bitnami
 * Ruby on Rails
-*Blockly
+* Blockly
 
 ## Recommendations
 * Pixelmator [http://www.pixelmator.com/] is an awesome image editing tool
