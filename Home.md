@@ -25,6 +25,7 @@ DO NOT ASK ABOUT THE PROJECTS I AM TESTING RIGHT NOW PLEASE. ONLY THE FINISHED P
 ## Delayed Projects
 * Wordpress on Bitnami
 * Ruby on Rails
+*Blockly
 
 ## Recommendations
 * Pixelmator [http://www.pixelmator.com/] is an awesome image editing tool
