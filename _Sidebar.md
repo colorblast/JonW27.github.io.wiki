@@ -1,0 +1,1 @@
+Jonathan Wong is a current student at Stuyvesant H.S. He pursues coding and debate in his free time and is mostly self-taught.
