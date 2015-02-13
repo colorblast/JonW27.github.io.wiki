@@ -6,8 +6,8 @@ Ask a question here if it is on the following:
 * my projects that don't have their own wiki or documentation
 
 AND 
-*Is not already answered
-*Not about me personally /email me for that/
+* Is not already answered
+* Not about me personally /email me for that/
 
 
 Rooter documentation should be available if you download it, successfully install it, and then open it up and type help.
@@ -17,18 +17,18 @@ DO NOT ASK ABOUT THE PROJECTS I AM TESTING RIGHT NOW PLEASE. ONLY THE FINISHED P
 ## Updates
 
 ## Recent Projects
-*Working with Foundation
-*Working w/ Parse
-*Working with Appery.io
-*Working with Ghost
+* Working with Foundation
+* Working w/ Parse
+* Working with Appery.io
+* Working with Ghost
 
 ## Delayed Projects
-*Wordpress on Bitnami
-*Ruby on Rails
+* Wordpress on Bitnami
+* Ruby on Rails
 
 ## Recommendations
-*Pixelmator [http://www.pixelmator.com/] is an awesome image editing tool
-*Filezilla is an excellent FTP manager
-*Brackets is an open source editor by Adobe
-*Cloudup for storage
-*Github for public repos and Bitbucket for private repos
+* Pixelmator [http://www.pixelmator.com/] is an awesome image editing tool
+* Filezilla is an excellent FTP manager
+* Brackets is an open source editor by Adobe
+* Cloudup for storage
+* Github for public repos and Bitbucket for private repos
